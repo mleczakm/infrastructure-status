@@ -64,17 +64,17 @@
     "url": "https://warsztatowniasensoryczna.pl",
     "icon": "https://icons.duckduckgo.com/ip3/warsztatowniasensoryczna.pl.ico",
     "slug": "warsztatownia-sensoryczna",
-    "status": "down",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.88%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.72%",
-    "time": 1919,
-    "timeDay": 761,
-    "timeWeek": 1136,
-    "timeMonth": 2629,
-    "timeYear": 1919,
+    "time": 1918,
+    "timeDay": 1031,
+    "timeWeek": 1185,
+    "timeMonth": 2601,
+    "timeYear": 1918,
     "dailyMinutesDown": {
       "2026-07-29": 20,
       "2026-08-08": 90,
@@ -85,7 +85,7 @@
       "2026-10-13": 60,
       "2026-10-23": 40,
       "2026-11-20": 53,
-      "2026-12-02": 0
+      "2026-12-02": 5
     }
   },
   {
