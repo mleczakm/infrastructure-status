@@ -1,7 +1,7 @@
 url: https://warsztatowniasensoryczna.pl
-status: up
-code: 200
-responseTime: 987
-lastUpdated: 2026-12-01T11:17:15.173Z
+status: down
+code: 502
+responseTime: 534
+lastUpdated: 2026-12-02T00:46:08.780Z
 startTime: 2026-05-21T11:04:24.957Z
 generator: Upptime <https://github.com/upptime/upptime>
