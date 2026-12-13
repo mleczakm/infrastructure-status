@@ -213,20 +213,21 @@
     "url": "https://wanda192-20090.mikrus.cloud/v1/stats",
     "icon": "https://icons.duckduckgo.com/ip3/wanda192-20090.mikrus.cloud.ico",
     "slug": "sprint-spaces-demo",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.80%",
-    "time": 639,
-    "timeDay": 587,
-    "timeWeek": 682,
-    "timeMonth": 725,
-    "timeYear": 639,
+    "time": 638,
+    "timeDay": 565,
+    "timeWeek": 664,
+    "timeMonth": 719,
+    "timeYear": 638,
     "dailyMinutesDown": {
       "2026-11-02": 90,
-      "2026-11-03": 40
+      "2026-11-03": 40,
+      "2026-12-13": 0
     }
   },
   {
