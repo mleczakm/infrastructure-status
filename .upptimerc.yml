@@ -25,7 +25,7 @@ sites:
     # Actions runner IPs Upptime runs from (fast edge 403, request never reaches
     # Beszel) and produced repeated false "down" alerts. This URL hits the
     # origin, so a failure means the hub is genuinely unreachable.
-    url: http://frog03.mikr.us:21363
+    url: http://$FROG_SERVER:21363
   - name: śledź.mleczki.pl
     url: https://xn--led-bza2n.mleczki.pl
   - name: SprintSpaces - strona
