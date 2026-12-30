@@ -1,7 +1,7 @@
 url: http://$FROG_SERVER:21363
 status: up
 code: 200
-responseTime: 286
-lastUpdated: 2026-12-29T04:28:27.891Z
+responseTime: 324
+lastUpdated: 2026-12-30T03:07:07.266Z
 startTime: 2026-04-25T18:11:01.134Z
 generator: Upptime <https://github.com/upptime/upptime>
