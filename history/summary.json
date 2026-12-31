@@ -169,9 +169,9 @@
     "url": "http://$FROG_SERVER:21363",
     "icon": "https://icons.duckduckgo.com/ip3/$frog_server.ico",
     "slug": "monitoring-na-frogu",
-    "status": "up",
+    "status": "down",
     "uptime": "99.28%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "95.13%",
     "uptimeYear": "99.28%",
@@ -185,7 +185,8 @@
       "2026-09-08": 310,
       "2026-11-07": 63,
       "2026-12-15": 1249,
-      "2026-12-14": 884
+      "2026-12-14": 884,
+      "2026-12-31": 0
     }
   },
   {
@@ -234,11 +235,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/wanda192-20090.mikrus.cloud.ico",
     "slug": "sprint-spaces-demo",
     "status": "up",
-    "uptime": "96.01%",
+    "uptime": "96.02%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "91.96%",
-    "uptimeYear": "96.01%",
+    "uptimeYear": "96.02%",
     "time": 658,
     "timeDay": 783,
     "timeWeek": 759,
